@@ -62,7 +62,7 @@
     "@better-auth/mongo-adapter": "^1.7.27",
     "better-auth": "^1.7.27",
     "mongodb": "^7.7.0",
-    "mongoose": "^9.11.4",
+    "mongoose": "^9.12.2",
     "zod": "^4.6.7"
   },
   "overrides": {
